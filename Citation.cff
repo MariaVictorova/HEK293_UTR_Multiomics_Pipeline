@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+
+title: "HEK293 3′UTR Multiomics Pipeline"
+
+message: >
+  If you use this software in your research,
+  please cite this repository.
+
+type: software
+
+authors:
+  - family-names: "Victorova"
+    given-names: "Maria"
+
+repository-code: "https://github.com/MariaVictorova/HEK293_UTR_Multiomics_Pipeline"
+
+license: MIT
+
+version: "1.0.0"
+
+date-released: 2026-07-01
+
+abstract: >
+  Reproducible bioinformatics pipeline integrating UTRdb,
+  Transcriptome Turnover Database (TTDB) and PaxDB to investigate
+  relationships between human 3′UTR length, mRNA half-life,
+  protein abundance and Gene Ontology functional classes
+  in HEK293 cells.
+
+keywords:
+  - bioinformatics
+  - HEK293
+  - UTRdb
+  - TTDB
+  - PaxDB
+  - mRNA stability
+  - protein abundance
+  - 3'UTR
+  - transcriptomics
+  - multiomics
